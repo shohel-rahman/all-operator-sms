@@ -1,0 +1,338 @@
+2025-07-30 10:40:16.031  INFO 12264 --- [restartedMain] com.desco.sms.AllTelecomSmsApplication   : Starting AllTelecomSmsApplication using Java 1.8.0_241 on HOICTMISL003 with PID 12264 (E:\STS_4.25 Workspace\sms\target\classes started by User in E:\STS_4.25 Workspace\sms)
+2025-07-30 10:40:16.051  INFO 12264 --- [restartedMain] com.desco.sms.AllTelecomSmsApplication   : No active profile set, falling back to 1 default profile: "default"
+2025-07-30 10:40:16.157  INFO 12264 --- [restartedMain] o.s.b.devtools.restart.ChangeableUrls    : The Class-Path manifest attribute in C:\Users\User\.m2\repository\com\oracle\database\jdbc\ojdbc8\21.5.0.0\ojdbc8-21.5.0.0.jar referenced one or more files that do not exist: file:/C:/Users/User/.m2/repository/com/oracle/database/jdbc/ojdbc8/21.5.0.0/oraclepki.jar
+2025-07-30 10:40:16.158  INFO 12264 --- [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2025-07-30 10:40:16.159  INFO 12264 --- [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2025-07-30 10:40:17.851  INFO 12264 --- [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-07-30 10:40:18.003  INFO 12264 --- [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 133 ms. Found 3 JPA repository interfaces.
+2025-07-30 10:40:19.653  INFO 12264 --- [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port(s): 9597 (http)
+2025-07-30 10:40:19.677  INFO 12264 --- [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-07-30 10:40:19.678  INFO 12264 --- [restartedMain] org.apache.catalina.core.StandardEngine  : Starting Servlet engine: [Apache Tomcat/9.0.83]
+2025-07-30 10:40:19.847  INFO 12264 --- [restartedMain] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-07-30 10:40:19.848  INFO 12264 --- [restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 3688 ms
+2025-07-30 10:40:20.696  INFO 12264 --- [restartedMain] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-07-30 10:40:20.933  INFO 12264 --- [restartedMain] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 5.6.15.Final
+2025-07-30 10:40:21.484  INFO 12264 --- [restartedMain] o.hibernate.annotations.common.Version   : HCANN000001: Hibernate Commons Annotations {5.1.2.Final}
+2025-07-30 10:40:21.729  INFO 12264 --- [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-07-30 10:40:23.064  INFO 12264 --- [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2025-07-30 10:40:23.179  INFO 12264 --- [restartedMain] org.hibernate.dialect.Dialect            : HHH000400: Using dialect: org.hibernate.dialect.Oracle10gDialect
+2025-07-30 10:40:27.751  INFO 12264 --- [restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+2025-07-30 10:40:27.771  INFO 12264 --- [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-07-30 10:40:29.117  WARN 12264 --- [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-07-30 10:40:30.154  INFO 12264 --- [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
+2025-07-30 10:40:30.170  INFO 12264 --- [restartedMain] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 2 endpoint(s) beneath base path '/actuator'
+2025-07-30 10:40:30.288  INFO 12264 --- [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port(s): 9597 (http) with context path ''
+2025-07-30 10:40:30.322  INFO 12264 --- [restartedMain] com.desco.sms.AllTelecomSmsApplication   : Started AllTelecomSmsApplication in 14.961 seconds (JVM running for 17.045)
+2025-07-30 10:40:31.029  INFO 12264 --- [RMI TCP Connection(5)-127.0.0.1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-07-30 10:40:31.029  INFO 12264 --- [RMI TCP Connection(5)-127.0.0.1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-07-30 10:40:31.032  INFO 12264 --- [RMI TCP Connection(5)-127.0.0.1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 3 ms
+2025-07-30 10:40:45.010  INFO 12264 --- [scheduling-1] com.desco.sms.service.GpDeliveryService  : (GP) New Delivery Check cycle starting....
+2025-07-30 10:40:45.252  INFO 12264 --- [scheduling-1] c.desco.sms.service.SmsDatabaseService   : (GP) 1 SMS pulled for DLR checking in 240ms
+2025-07-30 10:40:45.383  INFO 12264 --- [scheduling-1] c.desco.sms.service.SmsDatabaseService   : (GP)  DLR Check status updated in 130ms
+2025-07-30 10:40:46.531  INFO 12264 --- [scheduling-1] com.desco.sms.service.GpDeliveryService  : (GP) 1 API call completed in 1137ms
+2025-07-30 10:40:46.642  INFO 12264 --- [scheduling-1] com.desco.sms.service.GpDeliveryService  : (GP) Inserterd 1 rows in SMS Delivery Status Table
+2025-07-30 10:40:46.648  INFO 12264 --- [scheduling-1] c.desco.sms.service.SmsDatabaseService   : (GP) Updated handset_delivery of those SMS in 6 ms
+2025-07-30 10:40:46.649  INFO 12264 --- [scheduling-1] com.desco.sms.service.GpDeliveryService  : (GP) Successful. 1638 ms elapsed for completing full cycle
+2025-07-30 10:41:00.008  INFO 12264 --- [scheduling-1] com.desco.sms.service.GpDeliveryService  : (GP) New Delivery Check cycle starting....
+2025-07-30 10:41:00.091  INFO 12264 --- [scheduling-1] c.desco.sms.service.SmsDatabaseService   : (GP)  No SMS pulled from DB
+2025-07-30 10:41:00.092  INFO 12264 --- [scheduling-1] com.desco.sms.service.GpDeliveryService  : (GP)  No DLR checking found.
+2025-07-30 10:41:22.934  INFO 12264 --- [File Watcher] rtingClassPathChangeChangedEventListener : Restarting due to 1 class path change (0 additions, 0 deletions, 1 modification)
+2025-07-30 10:41:23.352  INFO 12264 --- [Thread-10] o.apache.catalina.core.StandardService   : Stopping service [Tomcat]
+2025-07-30 10:41:23.356  INFO 12264 --- [Thread-10] o.a.c.c.C.[Tomcat].[localhost].[/]       : Destroying Spring FrameworkServlet 'dispatcherServlet'
+2025-07-30 10:41:23.425  INFO 12264 --- [Thread-10] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-07-30 10:41:23.435  INFO 12264 --- [Thread-10] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2025-07-30 10:41:23.456  INFO 12264 --- [Thread-10] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2025-07-30 10:41:23.824  INFO 12264 --- [restartedMain] com.desco.sms.AllTelecomSmsApplication   : Starting AllTelecomSmsApplication using Java 1.8.0_241 on HOICTMISL003 with PID 12264 (E:\STS_4.25 Workspace\sms\target\classes started by User in E:\STS_4.25 Workspace\sms)
+2025-07-30 10:41:23.825  INFO 12264 --- [restartedMain] com.desco.sms.AllTelecomSmsApplication   : No active profile set, falling back to 1 default profile: "default"
+2025-07-30 10:41:24.369  INFO 12264 --- [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-07-30 10:41:24.387  INFO 12264 --- [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 17 ms. Found 3 JPA repository interfaces.
+2025-07-30 10:41:24.575  INFO 12264 --- [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port(s): 9597 (http)
+2025-07-30 10:41:24.576  INFO 12264 --- [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-07-30 10:41:24.577  INFO 12264 --- [restartedMain] org.apache.catalina.core.StandardEngine  : Starting Servlet engine: [Apache Tomcat/9.0.83]
+2025-07-30 10:41:24.607  INFO 12264 --- [restartedMain] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-07-30 10:41:24.607  INFO 12264 --- [restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 779 ms
+2025-07-30 10:41:24.722  INFO 12264 --- [restartedMain] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-07-30 10:41:24.727  INFO 12264 --- [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Starting...
+2025-07-30 10:41:24.753  INFO 12264 --- [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Start completed.
+2025-07-30 10:41:24.754  INFO 12264 --- [restartedMain] org.hibernate.dialect.Dialect            : HHH000400: Using dialect: org.hibernate.dialect.Oracle10gDialect
+2025-07-30 10:52:36.767  INFO 4380 --- [restartedMain] com.desco.sms.AllTelecomSmsApplication   : Starting AllTelecomSmsApplication using Java 1.8.0_241 on HOICTMISL003 with PID 4380 (E:\STS_4.25 Workspace\sms\target\classes started by User in E:\STS_4.25 Workspace\sms)
+2025-07-30 10:52:36.769  INFO 4380 --- [restartedMain] com.desco.sms.AllTelecomSmsApplication   : No active profile set, falling back to 1 default profile: "default"
+2025-07-30 10:52:36.861  INFO 4380 --- [restartedMain] o.s.b.devtools.restart.ChangeableUrls    : The Class-Path manifest attribute in C:\Users\User\.m2\repository\com\oracle\database\jdbc\ojdbc8\21.5.0.0\ojdbc8-21.5.0.0.jar referenced one or more files that do not exist: file:/C:/Users/User/.m2/repository/com/oracle/database/jdbc/ojdbc8/21.5.0.0/oraclepki.jar
+2025-07-30 10:52:36.862  INFO 4380 --- [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2025-07-30 10:52:36.862  INFO 4380 --- [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2025-07-30 10:52:38.330  INFO 4380 --- [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-07-30 10:52:38.442  INFO 4380 --- [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 95 ms. Found 3 JPA repository interfaces.
+2025-07-30 10:52:39.457  INFO 4380 --- [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port(s): 9597 (http)
+2025-07-30 10:52:39.474  INFO 4380 --- [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-07-30 10:52:39.474  INFO 4380 --- [restartedMain] org.apache.catalina.core.StandardEngine  : Starting Servlet engine: [Apache Tomcat/9.0.83]
+2025-07-30 10:52:39.611  INFO 4380 --- [restartedMain] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-07-30 10:52:39.612  INFO 4380 --- [restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 2748 ms
+2025-07-30 10:52:40.205  INFO 4380 --- [restartedMain] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-07-30 10:52:40.293  INFO 4380 --- [restartedMain] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 5.6.15.Final
+2025-07-30 10:52:40.509  INFO 4380 --- [restartedMain] o.hibernate.annotations.common.Version   : HCANN000001: Hibernate Commons Annotations {5.1.2.Final}
+2025-07-30 10:52:40.674  INFO 4380 --- [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-07-30 10:52:41.897  INFO 4380 --- [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2025-07-30 10:52:41.951  INFO 4380 --- [restartedMain] org.hibernate.dialect.Dialect            : HHH000400: Using dialect: org.hibernate.dialect.Oracle10gDialect
+2025-07-30 10:52:45.509  INFO 4380 --- [restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+2025-07-30 10:52:45.533  INFO 4380 --- [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-07-30 10:52:46.489  WARN 4380 --- [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-07-30 10:52:47.342  INFO 4380 --- [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
+2025-07-30 10:52:47.356  INFO 4380 --- [restartedMain] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 2 endpoint(s) beneath base path '/actuator'
+2025-07-30 10:52:47.426  INFO 4380 --- [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port(s): 9597 (http) with context path ''
+2025-07-30 10:52:47.463  INFO 4380 --- [restartedMain] com.desco.sms.AllTelecomSmsApplication   : Started AllTelecomSmsApplication in 11.276 seconds (JVM running for 13.012)
+2025-07-30 10:52:47.889  INFO 4380 --- [RMI TCP Connection(4)-127.0.0.1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-07-30 10:52:47.889  INFO 4380 --- [RMI TCP Connection(4)-127.0.0.1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-07-30 10:52:47.893  INFO 4380 --- [RMI TCP Connection(4)-127.0.0.1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 4 ms
+2025-07-30 10:53:00.009  INFO 4380 --- [scheduling-1] com.desco.sms.service.GpDeliveryService  : (GP) New Delivery Check cycle starting....
+2025-07-30 10:53:00.279  INFO 4380 --- [scheduling-1] c.desco.sms.service.SmsDatabaseService   : (GP)  No SMS pulled from DB
+2025-07-30 10:53:00.280  INFO 4380 --- [scheduling-1] com.desco.sms.service.GpDeliveryService  : (GP)  No DLR checking found.
+2025-07-30 10:53:08.433  INFO 4380 --- [File Watcher] rtingClassPathChangeChangedEventListener : Restarting due to 1 class path change (0 additions, 0 deletions, 1 modification)
+2025-07-30 10:53:08.861  INFO 4380 --- [Thread-10] o.apache.catalina.core.StandardService   : Stopping service [Tomcat]
+2025-07-30 10:53:08.863  INFO 4380 --- [Thread-10] o.a.c.c.C.[Tomcat].[localhost].[/]       : Destroying Spring FrameworkServlet 'dispatcherServlet'
+2025-07-30 10:53:08.885  INFO 4380 --- [Thread-10] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-07-30 10:53:08.894  INFO 4380 --- [Thread-10] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2025-07-30 10:53:08.911  INFO 4380 --- [Thread-10] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2025-07-30 10:53:09.239  INFO 4380 --- [restartedMain] com.desco.sms.AllTelecomSmsApplication   : Starting AllTelecomSmsApplication using Java 1.8.0_241 on HOICTMISL003 with PID 4380 (E:\STS_4.25 Workspace\sms\target\classes started by User in E:\STS_4.25 Workspace\sms)
+2025-07-30 10:53:09.240  INFO 4380 --- [restartedMain] com.desco.sms.AllTelecomSmsApplication   : No active profile set, falling back to 1 default profile: "default"
+2025-07-30 10:53:09.736  INFO 4380 --- [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-07-30 10:53:09.755  INFO 4380 --- [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 17 ms. Found 3 JPA repository interfaces.
+2025-07-30 10:53:09.983  INFO 4380 --- [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port(s): 9597 (http)
+2025-07-30 10:53:09.984  INFO 4380 --- [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-07-30 10:53:09.984  INFO 4380 --- [restartedMain] org.apache.catalina.core.StandardEngine  : Starting Servlet engine: [Apache Tomcat/9.0.83]
+2025-07-30 10:53:10.013  INFO 4380 --- [restartedMain] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-07-30 10:53:10.014  INFO 4380 --- [restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 767 ms
+2025-07-30 10:53:10.202  INFO 4380 --- [restartedMain] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-07-30 10:53:10.208  INFO 4380 --- [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Starting...
+2025-07-30 10:53:10.236  INFO 4380 --- [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Start completed.
+2025-07-30 10:53:10.236  INFO 4380 --- [restartedMain] org.hibernate.dialect.Dialect            : HHH000400: Using dialect: org.hibernate.dialect.Oracle10gDialect
+2025-07-30 10:53:12.003  INFO 4380 --- [restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+2025-07-30 10:53:12.004  INFO 4380 --- [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-07-30 10:53:12.275  WARN 4380 --- [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-07-30 10:53:12.531  INFO 4380 --- [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
+2025-07-30 10:53:12.537  INFO 4380 --- [restartedMain] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 2 endpoint(s) beneath base path '/actuator'
+2025-07-30 10:53:12.561  INFO 4380 --- [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port(s): 9597 (http) with context path ''
+2025-07-30 10:53:12.579  INFO 4380 --- [restartedMain] com.desco.sms.AllTelecomSmsApplication   : Started AllTelecomSmsApplication in 3.38 seconds (JVM running for 38.127)
+2025-07-30 10:53:12.586  INFO 4380 --- [restartedMain] .ConditionEvaluationDeltaLoggingListener : Condition evaluation unchanged
+2025-07-30 10:53:15.010  INFO 4380 --- [scheduling-1] com.desco.sms.service.GpSmsService       : (GP) [SINGLE]  New cycle is starting
+2025-07-30 10:53:15.272  INFO 4380 --- [scheduling-1] c.desco.sms.service.SmsDatabaseService   : (GP) 1 single SMS pulled in 258ms
+2025-07-30 10:53:15.469  INFO 4380 --- [scheduling-1] c.desco.sms.service.SmsDatabaseService   : (GP) sentStatus(P), senderId, pullDate updated of those rows
+2025-07-30 10:53:15.469  INFO 4380 --- [scheduling-1] c.desco.sms.service.SmsDatabaseService   : (GP)  single SMS pull status updated in 197ms
+2025-07-30 10:53:15.487  INFO 4380 --- [scheduling-1] com.desco.sms.service.GpSmsService       : (GP) [SINGLE] SMS are converted to JSON object
+2025-07-30 10:53:15.840  INFO 4380 --- [scheduling-1] com.desco.sms.service.GpSmsService       : (GP) [SINGLE] 1 API call completed in 351ms
+2025-07-30 10:53:15.925  INFO 4380 --- [scheduling-1] c.desco.sms.service.SmsDatabaseService   : (GP) Updated sent_status, sent_date, operator_id, handset_delivery of those SMS in 36 ms
+2025-07-30 10:53:15.925  INFO 4380 --- [scheduling-1] com.desco.sms.service.GpSmsService       : (GP)[SINGLE] Successfull. 911 ms elapsed for completing full cycle
+2025-07-30 10:53:20.010  INFO 4380 --- [scheduling-1] com.desco.sms.service.GpSmsService       : (GP) [GROUP]  New cycle is starting
+2025-07-30 10:53:20.077  WARN 4380 --- [scheduling-1] c.desco.sms.service.SmsDatabaseService   : (GP)  No SMS pulled from DB
+2025-07-30 10:53:20.077  INFO 4380 --- [scheduling-1] com.desco.sms.service.GpSmsService       : (GP) [GROUP]  No SMS found for furhter processing
+2025-07-30 10:53:20.078  INFO 4380 --- [scheduling-1] com.desco.sms.service.GpSmsService       : (GP) [SINGLE]  New cycle is starting
+2025-07-30 10:53:20.109  INFO 4380 --- [scheduling-1] c.desco.sms.service.SmsDatabaseService   : (GP)  No SMS pulled from DB
+2025-07-30 10:53:20.110  INFO 4380 --- [scheduling-1] com.desco.sms.service.GpSmsService       : (GP) [SINGLE]  No SMS found for furhter processing
+2025-07-30 10:53:25.012  INFO 4380 --- [scheduling-1] com.desco.sms.service.GpSmsService       : (GP) [SINGLE]  New cycle is starting
+2025-07-30 10:53:25.086  INFO 4380 --- [scheduling-1] c.desco.sms.service.SmsDatabaseService   : (GP)  No SMS pulled from DB
+2025-07-30 10:53:25.087  INFO 4380 --- [scheduling-1] com.desco.sms.service.GpSmsService       : (GP) [SINGLE]  No SMS found for furhter processing
+2025-07-30 10:53:30.013  INFO 4380 --- [scheduling-1] com.desco.sms.service.GpSmsService       : (GP) [SINGLE]  New cycle is starting
+2025-07-30 10:53:30.042  INFO 4380 --- [scheduling-1] c.desco.sms.service.SmsDatabaseService   : (GP)  No SMS pulled from DB
+2025-07-30 10:53:30.042  INFO 4380 --- [scheduling-1] com.desco.sms.service.GpSmsService       : (GP) [SINGLE]  No SMS found for furhter processing
+2025-07-30 10:53:35.014  INFO 4380 --- [scheduling-1] com.desco.sms.service.GpSmsService       : (GP) [SINGLE]  New cycle is starting
+2025-07-30 10:53:35.080  INFO 4380 --- [scheduling-1] c.desco.sms.service.SmsDatabaseService   : (GP)  No SMS pulled from DB
+2025-07-30 10:53:35.080  INFO 4380 --- [scheduling-1] com.desco.sms.service.GpSmsService       : (GP) [SINGLE]  No SMS found for furhter processing
+2025-07-30 10:53:40.015  INFO 4380 --- [scheduling-1] com.desco.sms.service.GpSmsService       : (GP) [SINGLE]  New cycle is starting
+2025-07-30 10:53:40.090  INFO 4380 --- [scheduling-1] c.desco.sms.service.SmsDatabaseService   : (GP)  No SMS pulled from DB
+2025-07-30 10:53:40.092  INFO 4380 --- [scheduling-1] com.desco.sms.service.GpSmsService       : (GP) [SINGLE]  No SMS found for furhter processing
+2025-07-30 10:53:40.093  INFO 4380 --- [scheduling-1] com.desco.sms.service.GpSmsService       : (GP) [GROUP]  New cycle is starting
+2025-07-30 10:53:40.125  WARN 4380 --- [scheduling-1] c.desco.sms.service.SmsDatabaseService   : (GP)  No SMS pulled from DB
+2025-07-30 10:53:40.125  INFO 4380 --- [scheduling-1] com.desco.sms.service.GpSmsService       : (GP) [GROUP]  No SMS found for furhter processing
+2025-07-30 10:53:45.006  INFO 4380 --- [scheduling-1] com.desco.sms.service.GpSmsService       : (GP) [SINGLE]  New cycle is starting
+2025-07-30 10:53:45.076  INFO 4380 --- [scheduling-1] c.desco.sms.service.SmsDatabaseService   : (GP)  No SMS pulled from DB
+2025-07-30 10:53:45.076  INFO 4380 --- [scheduling-1] com.desco.sms.service.GpSmsService       : (GP) [SINGLE]  No SMS found for furhter processing
+2025-07-30 10:53:45.077  INFO 4380 --- [scheduling-1] com.desco.sms.service.GpDeliveryService  : (GP) New Delivery Check cycle starting....
+2025-07-30 10:53:45.135  INFO 4380 --- [scheduling-1] c.desco.sms.service.SmsDatabaseService   : (GP)  No SMS pulled from DB
+2025-07-30 10:53:45.135  INFO 4380 --- [scheduling-1] com.desco.sms.service.GpDeliveryService  : (GP)  No DLR checking found.
+2025-07-30 10:53:50.004  INFO 4380 --- [scheduling-1] com.desco.sms.service.GpSmsService       : (GP) [SINGLE]  New cycle is starting
+2025-07-30 10:53:50.094  INFO 4380 --- [scheduling-1] c.desco.sms.service.SmsDatabaseService   : (GP)  No SMS pulled from DB
+2025-07-30 10:53:50.094  INFO 4380 --- [scheduling-1] com.desco.sms.service.GpSmsService       : (GP) [SINGLE]  No SMS found for furhter processing
+2025-07-30 10:53:55.014  INFO 4380 --- [scheduling-1] com.desco.sms.service.GpSmsService       : (GP) [SINGLE]  New cycle is starting
+2025-07-30 10:53:55.047  INFO 4380 --- [scheduling-1] c.desco.sms.service.SmsDatabaseService   : (GP)  No SMS pulled from DB
+2025-07-30 10:53:55.048  INFO 4380 --- [scheduling-1] com.desco.sms.service.GpSmsService       : (GP) [SINGLE]  No SMS found for furhter processing
+2025-07-30 10:54:00.002  INFO 4380 --- [scheduling-1] com.desco.sms.service.GpDeliveryService  : (GP) New Delivery Check cycle starting....
+2025-07-30 10:54:00.078  INFO 4380 --- [scheduling-1] c.desco.sms.service.SmsDatabaseService   : (GP)  No SMS pulled from DB
+2025-07-30 10:54:00.078  INFO 4380 --- [scheduling-1] com.desco.sms.service.GpDeliveryService  : (GP)  No DLR checking found.
+2025-07-30 10:54:00.079  INFO 4380 --- [scheduling-1] com.desco.sms.service.GpSmsService       : (GP) [SINGLE]  New cycle is starting
+2025-07-30 10:54:00.107  INFO 4380 --- [scheduling-1] c.desco.sms.service.SmsDatabaseService   : (GP)  No SMS pulled from DB
+2025-07-30 10:54:00.107  INFO 4380 --- [scheduling-1] com.desco.sms.service.GpSmsService       : (GP) [SINGLE]  No SMS found for furhter processing
+2025-07-30 10:54:00.108  INFO 4380 --- [scheduling-1] com.desco.sms.service.GpSmsService       : (GP) [GROUP]  New cycle is starting
+2025-07-30 10:54:00.132  WARN 4380 --- [scheduling-1] c.desco.sms.service.SmsDatabaseService   : (GP)  No SMS pulled from DB
+2025-07-30 10:54:00.132  INFO 4380 --- [scheduling-1] com.desco.sms.service.GpSmsService       : (GP) [GROUP]  No SMS found for furhter processing
+2025-07-30 10:54:05.003  INFO 4380 --- [scheduling-1] com.desco.sms.service.GpSmsService       : (GP) [SINGLE]  New cycle is starting
+2025-07-30 10:54:05.074  INFO 4380 --- [scheduling-1] c.desco.sms.service.SmsDatabaseService   : (GP)  No SMS pulled from DB
+2025-07-30 10:54:05.074  INFO 4380 --- [scheduling-1] com.desco.sms.service.GpSmsService       : (GP) [SINGLE]  No SMS found for furhter processing
+2025-07-30 10:54:10.005  INFO 4380 --- [scheduling-1] com.desco.sms.service.GpSmsService       : (GP) [SINGLE]  New cycle is starting
+2025-07-30 10:54:10.069  INFO 4380 --- [scheduling-1] c.desco.sms.service.SmsDatabaseService   : (GP)  No SMS pulled from DB
+2025-07-30 10:54:10.069  INFO 4380 --- [scheduling-1] com.desco.sms.service.GpSmsService       : (GP) [SINGLE]  No SMS found for furhter processing
+2025-07-30 10:54:15.015  INFO 4380 --- [scheduling-1] com.desco.sms.service.GpSmsService       : (GP) [SINGLE]  New cycle is starting
+2025-07-30 10:54:15.087  INFO 4380 --- [scheduling-1] c.desco.sms.service.SmsDatabaseService   : (GP)  No SMS pulled from DB
+2025-07-30 10:54:15.087  INFO 4380 --- [scheduling-1] com.desco.sms.service.GpSmsService       : (GP) [SINGLE]  No SMS found for furhter processing
+2025-07-30 10:54:20.016  INFO 4380 --- [scheduling-1] com.desco.sms.service.GpSmsService       : (GP) [SINGLE]  New cycle is starting
+2025-07-30 10:54:20.049  INFO 4380 --- [scheduling-1] c.desco.sms.service.SmsDatabaseService   : (GP)  No SMS pulled from DB
+2025-07-30 10:54:20.050  INFO 4380 --- [scheduling-1] com.desco.sms.service.GpSmsService       : (GP) [SINGLE]  No SMS found for furhter processing
+2025-07-30 10:54:20.050  INFO 4380 --- [scheduling-1] com.desco.sms.service.GpSmsService       : (GP) [GROUP]  New cycle is starting
+2025-07-30 10:54:20.083  WARN 4380 --- [scheduling-1] c.desco.sms.service.SmsDatabaseService   : (GP)  No SMS pulled from DB
+2025-07-30 10:54:20.083  INFO 4380 --- [scheduling-1] com.desco.sms.service.GpSmsService       : (GP) [GROUP]  No SMS found for furhter processing
+2025-07-30 10:54:24.093  INFO 4380 --- [File Watcher] rtingClassPathChangeChangedEventListener : Restarting due to 1 class path change (0 additions, 0 deletions, 1 modification)
+2025-07-30 10:54:24.579  INFO 4380 --- [Thread-14] o.apache.catalina.core.StandardService   : Stopping service [Tomcat]
+2025-07-30 10:54:24.604  INFO 4380 --- [Thread-14] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-07-30 10:54:24.607  INFO 4380 --- [Thread-14] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Shutdown initiated...
+2025-07-30 10:54:24.635  INFO 4380 --- [Thread-14] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Shutdown completed.
+2025-07-30 10:54:25.248  INFO 4380 --- [restartedMain] com.desco.sms.AllTelecomSmsApplication   : Starting AllTelecomSmsApplication using Java 1.8.0_241 on HOICTMISL003 with PID 4380 (E:\STS_4.25 Workspace\sms\target\classes started by User in E:\STS_4.25 Workspace\sms)
+2025-07-30 10:54:25.250  INFO 4380 --- [restartedMain] com.desco.sms.AllTelecomSmsApplication   : No active profile set, falling back to 1 default profile: "default"
+2025-07-30 10:54:25.966  INFO 4380 --- [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-07-30 10:54:25.993  INFO 4380 --- [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 27 ms. Found 3 JPA repository interfaces.
+2025-07-30 10:54:26.218  INFO 4380 --- [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port(s): 9597 (http)
+2025-07-30 10:54:26.274  INFO 4380 --- [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-07-30 10:54:26.275  INFO 4380 --- [restartedMain] org.apache.catalina.core.StandardEngine  : Starting Servlet engine: [Apache Tomcat/9.0.83]
+2025-07-30 10:54:26.295  INFO 4380 --- [restartedMain] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-07-30 10:54:26.296  INFO 4380 --- [restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1039 ms
+2025-07-30 10:54:26.528  INFO 4380 --- [restartedMain] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-07-30 10:54:26.534  INFO 4380 --- [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-3 - Starting...
+2025-07-30 10:54:26.569  INFO 4380 --- [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-3 - Start completed.
+2025-07-30 10:54:26.570  INFO 4380 --- [restartedMain] org.hibernate.dialect.Dialect            : HHH000400: Using dialect: org.hibernate.dialect.Oracle10gDialect
+2025-07-30 10:54:28.707  INFO 4380 --- [restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+2025-07-30 10:54:28.707  INFO 4380 --- [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-07-30 10:54:28.966  WARN 4380 --- [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-07-30 10:54:29.307  INFO 4380 --- [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
+2025-07-30 10:54:29.318  INFO 4380 --- [restartedMain] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 2 endpoint(s) beneath base path '/actuator'
+2025-07-30 10:54:29.364  INFO 4380 --- [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port(s): 9597 (http) with context path ''
+2025-07-30 10:54:29.390  INFO 4380 --- [restartedMain] com.desco.sms.AllTelecomSmsApplication   : Started AllTelecomSmsApplication in 4.197 seconds (JVM running for 114.938)
+2025-07-30 10:54:29.396  INFO 4380 --- [restartedMain] .ConditionEvaluationDeltaLoggingListener : Condition evaluation unchanged
+2025-07-30 10:54:30.013  INFO 4380 --- [scheduling-1] com.desco.sms.service.GpSmsService       : (GP) [SINGLE]  New cycle is starting
+2025-07-30 10:54:30.170  INFO 4380 --- [scheduling-1] c.desco.sms.service.SmsDatabaseService   : (GP)  No SMS pulled from DB
+2025-07-30 10:54:30.171  INFO 4380 --- [scheduling-1] com.desco.sms.service.GpSmsService       : (GP) [SINGLE]  No SMS found for furhter processing
+2025-07-30 10:54:35.007  INFO 4380 --- [scheduling-1] com.desco.sms.service.GpSmsService       : (GP) [SINGLE]  New cycle is starting
+2025-07-30 10:54:35.107  INFO 4380 --- [scheduling-1] c.desco.sms.service.SmsDatabaseService   : (GP)  No SMS pulled from DB
+2025-07-30 10:54:35.107  INFO 4380 --- [scheduling-1] com.desco.sms.service.GpSmsService       : (GP) [SINGLE]  No SMS found for furhter processing
+2025-07-30 10:54:40.009  INFO 4380 --- [scheduling-1] com.desco.sms.service.GpSmsService       : (GP) [SINGLE]  New cycle is starting
+2025-07-30 10:54:40.083  INFO 4380 --- [scheduling-1] c.desco.sms.service.SmsDatabaseService   : (GP)  No SMS pulled from DB
+2025-07-30 10:54:40.083  INFO 4380 --- [scheduling-1] com.desco.sms.service.GpSmsService       : (GP) [SINGLE]  No SMS found for furhter processing
+2025-07-30 10:54:40.084  INFO 4380 --- [scheduling-1] com.desco.sms.service.GpSmsService       : (GP) [GROUP]  New cycle is starting
+2025-07-30 10:54:40.113  WARN 4380 --- [scheduling-1] c.desco.sms.service.SmsDatabaseService   : (GP)  No SMS pulled from DB
+2025-07-30 10:54:40.114  INFO 4380 --- [scheduling-1] com.desco.sms.service.GpSmsService       : (GP) [GROUP]  No SMS found for furhter processing
+2025-07-30 10:54:45.009  INFO 4380 --- [scheduling-1] com.desco.sms.service.GpDeliveryService  : (GP) New Delivery Check cycle starting....
+2025-07-30 10:54:45.092  INFO 4380 --- [scheduling-1] c.desco.sms.service.SmsDatabaseService   : (GP)  No SMS pulled from DB
+2025-07-30 10:54:45.093  INFO 4380 --- [scheduling-1] com.desco.sms.service.GpDeliveryService  : (GP)  No DLR checking found.
+2025-07-30 10:54:45.093  INFO 4380 --- [scheduling-1] com.desco.sms.service.GpSmsService       : (GP) [SINGLE]  New cycle is starting
+2025-07-30 10:54:45.122  INFO 4380 --- [scheduling-1] c.desco.sms.service.SmsDatabaseService   : (GP)  No SMS pulled from DB
+2025-07-30 10:54:45.122  INFO 4380 --- [scheduling-1] com.desco.sms.service.GpSmsService       : (GP) [SINGLE]  No SMS found for furhter processing
+2025-07-30 10:54:50.008  INFO 4380 --- [scheduling-1] com.desco.sms.service.GpSmsService       : (GP) [SINGLE]  New cycle is starting
+2025-07-30 10:54:50.083  INFO 4380 --- [scheduling-1] c.desco.sms.service.SmsDatabaseService   : (GP)  No SMS pulled from DB
+2025-07-30 10:54:50.083  INFO 4380 --- [scheduling-1] com.desco.sms.service.GpSmsService       : (GP) [SINGLE]  No SMS found for furhter processing
+2025-07-30 10:54:55.014  INFO 4380 --- [scheduling-1] com.desco.sms.service.GpSmsService       : (GP) [SINGLE]  New cycle is starting
+2025-07-30 10:54:55.089  INFO 4380 --- [scheduling-1] c.desco.sms.service.SmsDatabaseService   : (GP)  No SMS pulled from DB
+2025-07-30 10:54:55.090  INFO 4380 --- [scheduling-1] com.desco.sms.service.GpSmsService       : (GP) [SINGLE]  No SMS found for furhter processing
+2025-07-30 10:55:00.012  INFO 4380 --- [scheduling-1] com.desco.sms.service.GpDeliveryService  : (GP) New Delivery Check cycle starting....
+2025-07-30 10:55:00.074  INFO 4380 --- [scheduling-1] c.desco.sms.service.SmsDatabaseService   : (GP)  No SMS pulled from DB
+2025-07-30 10:55:00.075  INFO 4380 --- [scheduling-1] com.desco.sms.service.GpDeliveryService  : (GP)  No DLR checking found.
+2025-07-30 10:55:00.075  INFO 4380 --- [scheduling-1] com.desco.sms.service.GpSmsService       : (GP) [SINGLE]  New cycle is starting
+2025-07-30 10:55:00.106  INFO 4380 --- [scheduling-1] c.desco.sms.service.SmsDatabaseService   : (GP)  No SMS pulled from DB
+2025-07-30 10:55:00.106  INFO 4380 --- [scheduling-1] com.desco.sms.service.GpSmsService       : (GP) [SINGLE]  No SMS found for furhter processing
+2025-07-30 10:55:00.107  INFO 4380 --- [scheduling-1] com.desco.sms.service.GpSmsService       : (GP) [GROUP]  New cycle is starting
+2025-07-30 10:55:00.142  WARN 4380 --- [scheduling-1] c.desco.sms.service.SmsDatabaseService   : (GP)  No SMS pulled from DB
+2025-07-30 10:55:00.142  INFO 4380 --- [scheduling-1] com.desco.sms.service.GpSmsService       : (GP) [GROUP]  No SMS found for furhter processing
+2025-07-30 10:55:05.007  INFO 4380 --- [scheduling-1] com.desco.sms.service.GpSmsService       : (GP) [SINGLE]  New cycle is starting
+2025-07-30 10:55:05.044  INFO 4380 --- [scheduling-1] c.desco.sms.service.SmsDatabaseService   : (GP)  No SMS pulled from DB
+2025-07-30 10:55:05.046  INFO 4380 --- [scheduling-1] com.desco.sms.service.GpSmsService       : (GP) [SINGLE]  No SMS found for furhter processing
+2025-07-30 10:55:10.006  INFO 4380 --- [scheduling-1] com.desco.sms.service.GpSmsService       : (GP) [SINGLE]  New cycle is starting
+2025-07-30 10:55:10.076  INFO 4380 --- [scheduling-1] c.desco.sms.service.SmsDatabaseService   : (GP)  No SMS pulled from DB
+2025-07-30 10:55:10.076  INFO 4380 --- [scheduling-1] com.desco.sms.service.GpSmsService       : (GP) [SINGLE]  No SMS found for furhter processing
+2025-07-30 10:55:15.005  INFO 4380 --- [scheduling-1] com.desco.sms.service.GpSmsService       : (GP) [SINGLE]  New cycle is starting
+2025-07-30 10:55:15.061  INFO 4380 --- [scheduling-1] c.desco.sms.service.SmsDatabaseService   : (GP)  No SMS pulled from DB
+2025-07-30 10:55:15.062  INFO 4380 --- [scheduling-1] com.desco.sms.service.GpSmsService       : (GP) [SINGLE]  No SMS found for furhter processing
+2025-07-30 10:55:20.002  INFO 4380 --- [scheduling-1] com.desco.sms.service.GpSmsService       : (GP) [SINGLE]  New cycle is starting
+2025-07-30 10:55:20.131  INFO 4380 --- [scheduling-1] c.desco.sms.service.SmsDatabaseService   : (GP)  No SMS pulled from DB
+2025-07-30 10:55:20.132  INFO 4380 --- [scheduling-1] com.desco.sms.service.GpSmsService       : (GP) [SINGLE]  No SMS found for furhter processing
+2025-07-30 10:55:20.132  INFO 4380 --- [scheduling-1] com.desco.sms.service.GpSmsService       : (GP) [GROUP]  New cycle is starting
+2025-07-30 10:55:20.157  WARN 4380 --- [scheduling-1] c.desco.sms.service.SmsDatabaseService   : (GP)  No SMS pulled from DB
+2025-07-30 10:55:20.157  INFO 4380 --- [scheduling-1] com.desco.sms.service.GpSmsService       : (GP) [GROUP]  No SMS found for furhter processing
+2025-07-30 10:55:25.009  INFO 4380 --- [scheduling-1] com.desco.sms.service.GpSmsService       : (GP) [SINGLE]  New cycle is starting
+2025-07-30 10:55:25.065  INFO 4380 --- [scheduling-1] c.desco.sms.service.SmsDatabaseService   : (GP)  No SMS pulled from DB
+2025-07-30 10:55:25.065  INFO 4380 --- [scheduling-1] com.desco.sms.service.GpSmsService       : (GP) [SINGLE]  No SMS found for furhter processing
+2025-07-30 10:55:30.011  INFO 4380 --- [scheduling-1] com.desco.sms.service.GpSmsService       : (GP) [SINGLE]  New cycle is starting
+2025-07-30 10:55:30.074  INFO 4380 --- [scheduling-1] c.desco.sms.service.SmsDatabaseService   : (GP)  No SMS pulled from DB
+2025-07-30 10:55:30.075  INFO 4380 --- [scheduling-1] com.desco.sms.service.GpSmsService       : (GP) [SINGLE]  No SMS found for furhter processing
+2025-07-30 10:55:35.008  INFO 4380 --- [scheduling-1] com.desco.sms.service.GpSmsService       : (GP) [SINGLE]  New cycle is starting
+2025-07-30 10:55:35.041  INFO 4380 --- [scheduling-1] c.desco.sms.service.SmsDatabaseService   : (GP)  No SMS pulled from DB
+2025-07-30 10:55:35.041  INFO 4380 --- [scheduling-1] com.desco.sms.service.GpSmsService       : (GP) [SINGLE]  No SMS found for furhter processing
+2025-07-30 10:55:40.011  INFO 4380 --- [scheduling-1] com.desco.sms.service.GpSmsService       : (GP) [SINGLE]  New cycle is starting
+2025-07-30 10:55:40.099  INFO 4380 --- [scheduling-1] c.desco.sms.service.SmsDatabaseService   : (GP)  No SMS pulled from DB
+2025-07-30 10:55:40.099  INFO 4380 --- [scheduling-1] com.desco.sms.service.GpSmsService       : (GP) [SINGLE]  No SMS found for furhter processing
+2025-07-30 10:55:40.100  INFO 4380 --- [scheduling-1] com.desco.sms.service.GpSmsService       : (GP) [GROUP]  New cycle is starting
+2025-07-30 10:55:40.126  WARN 4380 --- [scheduling-1] c.desco.sms.service.SmsDatabaseService   : (GP)  No SMS pulled from DB
+2025-07-30 10:55:40.126  INFO 4380 --- [scheduling-1] com.desco.sms.service.GpSmsService       : (GP) [GROUP]  No SMS found for furhter processing
+2025-07-30 10:55:45.004  INFO 4380 --- [scheduling-1] com.desco.sms.service.GpSmsService       : (GP) [SINGLE]  New cycle is starting
+2025-07-30 10:55:45.065  INFO 4380 --- [scheduling-1] c.desco.sms.service.SmsDatabaseService   : (GP)  No SMS pulled from DB
+2025-07-30 10:55:45.065  INFO 4380 --- [scheduling-1] com.desco.sms.service.GpSmsService       : (GP) [SINGLE]  No SMS found for furhter processing
+2025-07-30 10:55:45.067  INFO 4380 --- [scheduling-1] com.desco.sms.service.GpDeliveryService  : (GP) New Delivery Check cycle starting....
+2025-07-30 10:55:45.094  INFO 4380 --- [scheduling-1] c.desco.sms.service.SmsDatabaseService   : (GP) 1 SMS pulled for DLR checking in 26ms
+2025-07-30 10:55:45.108  INFO 4380 --- [scheduling-1] c.desco.sms.service.SmsDatabaseService   : (GP)  DLR Check status updated in 14ms
+2025-07-30 10:55:45.223  INFO 4380 --- [scheduling-1] com.desco.sms.service.GpDeliveryService  : (GP) 1 API call completed in 111ms
+2025-07-30 10:55:45.283  INFO 4380 --- [scheduling-1] com.desco.sms.service.GpDeliveryService  : (GP) Inserterd 1 rows in SMS Delivery Status Table
+2025-07-30 10:55:45.288  INFO 4380 --- [scheduling-1] c.desco.sms.service.SmsDatabaseService   : (GP) Updated handset_delivery of those SMS in 5 ms
+2025-07-30 10:55:45.288  INFO 4380 --- [scheduling-1] com.desco.sms.service.GpDeliveryService  : (GP) Successful. 220 ms elapsed for completing full cycle
+2025-07-30 10:55:50.011  INFO 4380 --- [scheduling-1] com.desco.sms.service.GpSmsService       : (GP) [SINGLE]  New cycle is starting
+2025-07-30 10:55:50.035  INFO 4380 --- [scheduling-1] c.desco.sms.service.SmsDatabaseService   : (GP)  No SMS pulled from DB
+2025-07-30 10:55:50.035  INFO 4380 --- [scheduling-1] com.desco.sms.service.GpSmsService       : (GP) [SINGLE]  No SMS found for furhter processing
+2025-07-30 10:55:55.011  INFO 4380 --- [scheduling-1] com.desco.sms.service.GpSmsService       : (GP) [SINGLE]  New cycle is starting
+2025-07-30 10:55:55.044  INFO 4380 --- [scheduling-1] c.desco.sms.service.SmsDatabaseService   : (GP)  No SMS pulled from DB
+2025-07-30 10:55:55.044  INFO 4380 --- [scheduling-1] com.desco.sms.service.GpSmsService       : (GP) [SINGLE]  No SMS found for furhter processing
+2025-07-30 10:56:00.005  INFO 4380 --- [scheduling-1] com.desco.sms.service.GpSmsService       : (GP) [SINGLE]  New cycle is starting
+2025-07-30 10:56:00.047  INFO 4380 --- [scheduling-1] c.desco.sms.service.SmsDatabaseService   : (GP)  No SMS pulled from DB
+2025-07-30 10:56:00.048  INFO 4380 --- [scheduling-1] com.desco.sms.service.GpSmsService       : (GP) [SINGLE]  No SMS found for furhter processing
+2025-07-30 10:56:00.048  INFO 4380 --- [scheduling-1] com.desco.sms.service.GpDeliveryService  : (GP) New Delivery Check cycle starting....
+2025-07-30 10:56:00.082  INFO 4380 --- [scheduling-1] c.desco.sms.service.SmsDatabaseService   : (GP)  No SMS pulled from DB
+2025-07-30 10:56:00.082  INFO 4380 --- [scheduling-1] com.desco.sms.service.GpDeliveryService  : (GP)  No DLR checking found.
+2025-07-30 10:56:00.083  INFO 4380 --- [scheduling-1] com.desco.sms.service.GpSmsService       : (GP) [GROUP]  New cycle is starting
+2025-07-30 10:56:00.112  WARN 4380 --- [scheduling-1] c.desco.sms.service.SmsDatabaseService   : (GP)  No SMS pulled from DB
+2025-07-30 10:56:00.112  INFO 4380 --- [scheduling-1] com.desco.sms.service.GpSmsService       : (GP) [GROUP]  No SMS found for furhter processing
+2025-07-30 10:56:05.007  INFO 4380 --- [scheduling-1] com.desco.sms.service.GpSmsService       : (GP) [SINGLE]  New cycle is starting
+2025-07-30 10:56:05.048  INFO 4380 --- [scheduling-1] c.desco.sms.service.SmsDatabaseService   : (GP)  No SMS pulled from DB
+2025-07-30 10:56:05.048  INFO 4380 --- [scheduling-1] com.desco.sms.service.GpSmsService       : (GP) [SINGLE]  No SMS found for furhter processing
+2025-07-30 10:56:10.008  INFO 4380 --- [scheduling-1] com.desco.sms.service.GpSmsService       : (GP) [SINGLE]  New cycle is starting
+2025-07-30 10:56:10.085  INFO 4380 --- [scheduling-1] c.desco.sms.service.SmsDatabaseService   : (GP)  No SMS pulled from DB
+2025-07-30 10:56:10.086  INFO 4380 --- [scheduling-1] com.desco.sms.service.GpSmsService       : (GP) [SINGLE]  No SMS found for furhter processing
+2025-07-30 10:56:15.003  INFO 4380 --- [scheduling-1] com.desco.sms.service.GpSmsService       : (GP) [SINGLE]  New cycle is starting
+2025-07-30 10:56:15.078  INFO 4380 --- [scheduling-1] c.desco.sms.service.SmsDatabaseService   : (GP)  No SMS pulled from DB
+2025-07-30 10:56:15.078  INFO 4380 --- [scheduling-1] com.desco.sms.service.GpSmsService       : (GP) [SINGLE]  No SMS found for furhter processing
+2025-07-30 10:56:20.010  INFO 4380 --- [scheduling-1] com.desco.sms.service.GpSmsService       : (GP) [SINGLE]  New cycle is starting
+2025-07-30 10:56:20.041  INFO 4380 --- [scheduling-1] c.desco.sms.service.SmsDatabaseService   : (GP)  No SMS pulled from DB
+2025-07-30 10:56:20.041  INFO 4380 --- [scheduling-1] com.desco.sms.service.GpSmsService       : (GP) [SINGLE]  No SMS found for furhter processing
+2025-07-30 10:56:20.042  INFO 4380 --- [scheduling-1] com.desco.sms.service.GpSmsService       : (GP) [GROUP]  New cycle is starting
+2025-07-30 10:56:20.072  WARN 4380 --- [scheduling-1] c.desco.sms.service.SmsDatabaseService   : (GP)  No SMS pulled from DB
+2025-07-30 10:56:20.072  INFO 4380 --- [scheduling-1] com.desco.sms.service.GpSmsService       : (GP) [GROUP]  No SMS found for furhter processing
+2025-07-30 10:56:25.009  INFO 4380 --- [scheduling-1] com.desco.sms.service.GpSmsService       : (GP) [SINGLE]  New cycle is starting
+2025-07-30 10:56:25.092  INFO 4380 --- [scheduling-1] c.desco.sms.service.SmsDatabaseService   : (GP)  No SMS pulled from DB
+2025-07-30 10:56:25.093  INFO 4380 --- [scheduling-1] com.desco.sms.service.GpSmsService       : (GP) [SINGLE]  No SMS found for furhter processing
+2025-07-30 10:56:30.010  INFO 4380 --- [scheduling-1] com.desco.sms.service.GpSmsService       : (GP) [SINGLE]  New cycle is starting
+2025-07-30 10:56:30.092  INFO 4380 --- [scheduling-1] c.desco.sms.service.SmsDatabaseService   : (GP)  No SMS pulled from DB
+2025-07-30 10:56:30.092  INFO 4380 --- [scheduling-1] com.desco.sms.service.GpSmsService       : (GP) [SINGLE]  No SMS found for furhter processing
+2025-07-30 10:56:35.003  INFO 4380 --- [scheduling-1] com.desco.sms.service.GpSmsService       : (GP) [SINGLE]  New cycle is starting
+2025-07-30 10:56:35.035  INFO 4380 --- [scheduling-1] c.desco.sms.service.SmsDatabaseService   : (GP)  No SMS pulled from DB
+2025-07-30 10:56:35.035  INFO 4380 --- [scheduling-1] com.desco.sms.service.GpSmsService       : (GP) [SINGLE]  No SMS found for furhter processing
+2025-07-30 10:56:40.004  INFO 4380 --- [scheduling-1] com.desco.sms.service.GpSmsService       : (GP) [SINGLE]  New cycle is starting
+2025-07-30 10:56:40.080  INFO 4380 --- [scheduling-1] c.desco.sms.service.SmsDatabaseService   : (GP)  No SMS pulled from DB
+2025-07-30 10:56:40.080  INFO 4380 --- [scheduling-1] com.desco.sms.service.GpSmsService       : (GP) [SINGLE]  No SMS found for furhter processing
+2025-07-30 10:56:40.081  INFO 4380 --- [scheduling-1] com.desco.sms.service.GpSmsService       : (GP) [GROUP]  New cycle is starting
+2025-07-30 10:56:40.107  WARN 4380 --- [scheduling-1] c.desco.sms.service.SmsDatabaseService   : (GP)  No SMS pulled from DB
+2025-07-30 10:56:40.108  INFO 4380 --- [scheduling-1] com.desco.sms.service.GpSmsService       : (GP) [GROUP]  No SMS found for furhter processing
+2025-07-30 10:56:45.011  INFO 4380 --- [scheduling-1] com.desco.sms.service.GpSmsService       : (GP) [SINGLE]  New cycle is starting
+2025-07-30 10:56:45.090  INFO 4380 --- [scheduling-1] c.desco.sms.service.SmsDatabaseService   : (GP)  No SMS pulled from DB
+2025-07-30 10:56:45.090  INFO 4380 --- [scheduling-1] com.desco.sms.service.GpSmsService       : (GP) [SINGLE]  No SMS found for furhter processing
+2025-07-30 10:56:45.091  INFO 4380 --- [scheduling-1] com.desco.sms.service.GpDeliveryService  : (GP) New Delivery Check cycle starting....
+2025-07-30 10:56:45.119  INFO 4380 --- [scheduling-1] c.desco.sms.service.SmsDatabaseService   : (GP)  No SMS pulled from DB
+2025-07-30 10:56:45.119  INFO 4380 --- [scheduling-1] com.desco.sms.service.GpDeliveryService  : (GP)  No DLR checking found.
+2025-07-30 10:56:50.001  INFO 4380 --- [scheduling-1] com.desco.sms.service.GpSmsService       : (GP) [SINGLE]  New cycle is starting
+2025-07-30 10:56:50.037  INFO 4380 --- [scheduling-1] c.desco.sms.service.SmsDatabaseService   : (GP)  No SMS pulled from DB
+2025-07-30 10:56:50.038  INFO 4380 --- [scheduling-1] com.desco.sms.service.GpSmsService       : (GP) [SINGLE]  No SMS found for furhter processing
+2025-07-30 10:56:53.331  INFO 4380 --- [RMI TCP Connection(10)-127.0.0.1] inMXBeanRegistrar$SpringApplicationAdmin : Application shutdown requested.
+2025-07-30 10:56:53.854  INFO 4380 --- [RMI TCP Connection(10)-127.0.0.1] o.apache.catalina.core.StandardService   : Stopping service [Tomcat]
+2025-07-30 10:56:53.874  INFO 4380 --- [RMI TCP Connection(10)-127.0.0.1] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-07-30 10:56:53.877  INFO 4380 --- [RMI TCP Connection(10)-127.0.0.1] com.zaxxer.hikari.HikariDataSource       : HikariPool-3 - Shutdown initiated...
+2025-07-30 10:56:53.890  INFO 4380 --- [RMI TCP Connection(10)-127.0.0.1] com.zaxxer.hikari.HikariDataSource       : HikariPool-3 - Shutdown completed.

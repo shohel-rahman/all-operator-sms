@@ -1,0 +1,5 @@
+{"properties": [{
+  "name": "teletalk.fetch.multiplier",
+  "type": "java.lang.String",
+  "description": "A description for 'teletalk.fetch.multiplier'"
+}]}
