@@ -14,8 +14,8 @@ import lombok.Data;
 @Entity
 @Data
 @JsonIgnoreProperties({"Server_Time","server", "sms_class", "current_credit_master"})
-//@Table(name = "BULK_RESPONSE", schema = "SMS_STORAGE")
-@Table(name = "BULK_RESPONSE", schema = "SHOHEL")
+@Table(name = "BULK_RESPONSE", schema = "SMS_STORAGE")
+//@Table(name = "BULK_RESPONSE", schema = "SHOHEL")
 public class TeleBulkResponseModel {
 	@Id
 	@Column (name = "CID")

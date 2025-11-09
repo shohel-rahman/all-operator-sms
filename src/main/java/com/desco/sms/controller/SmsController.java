@@ -41,7 +41,8 @@ public class SmsController {
 
 
 //	@Scheduled(cron = "*/2 * 7-22 * * *")
-	@Scheduled(cron = "${teletalk.send.schedule.group}")
+//	@Scheduled(cron = "${teletalk.send.schedule.group}", initialDelay = 203000)
+	@Scheduled(fixedRateString = "${teletalk.send.schedule.group}", initialDelay = 203000)
 	@PostMapping("/teletalk/group")
 	public void triggerTeletalkGroup() {
 		if (isTeletalkActive) {
@@ -49,7 +50,8 @@ public class SmsController {
 		}
 	}
 	
-	@Scheduled(cron = "${teletalk.send.schedule.single}")
+//	@Scheduled(cron = "${teletalk.send.schedule.single}", initialDelay = 184000)
+	@Scheduled(fixedRateString = "${teletalk.send.schedule.single}", initialDelay = 184000)
 	@PostMapping("/teletalk/single")
 	public void triggerTeletalkSingle() {
 		if (isTeletalkActive) {
@@ -59,7 +61,8 @@ public class SmsController {
 
 	
 //	@Scheduled(cron = "*/2 * * * * *")
-	@Scheduled(cron = "${banglalink.send.schedule.group}")
+//	@Scheduled(cron = "${banglalink.send.schedule.group}", initialDelay = 145000)
+	@Scheduled(fixedRateString = "${banglalink.send.schedule.group}", initialDelay = 145000)
 	@PostMapping("/banglalink/group")
 	public void triggerBanglalinkGroup() {
 		if (isBanglalinkActive) {
@@ -67,7 +70,8 @@ public class SmsController {
 		}
 	}
 	
-	@Scheduled(cron = "${banglalink.send.schedule.single}")
+//	@Scheduled(cron = "${banglalink.send.schedule.single}", initialDelay = 125000)
+	@Scheduled( fixedRateString =  "${banglalink.send.schedule.single}", initialDelay = 125000)
 	@PostMapping("/banglalink/single")
 	public void triggerBanglalinkSingle() {
 		if (isBanglalinkActive) {
@@ -76,7 +80,8 @@ public class SmsController {
 	}
 	
 //	@Scheduled(cron = "*/3 * 7-22 * * *")
-	@Scheduled(cron = "${gp.send.schedule.single}")
+//	@Scheduled(cron = "${gp.send.schedule.single}", initialDelay = 2000)
+	@Scheduled(fixedRateString = "${gp.send.schedule.single}", initialDelay = 2000)
 	@PostMapping("/gp/single")
 	public void triggerGp() {
 		if (isGpActive) {
@@ -84,7 +89,8 @@ public class SmsController {
 		}
 	}
 
-	@Scheduled(cron = "${gp.send.schedule.group}")
+//	@Scheduled(cron = "${gp.send.schedule.group}", initialDelay = 22000)
+	@Scheduled(fixedRateString = "${gp.send.schedule.group}", initialDelay = 22000)
 	@PostMapping("/gp/group")
 	public void triggerGpGroup() {
 		if (isGpActive) {
@@ -92,7 +98,8 @@ public class SmsController {
 		}
 	}
 	
-	@Scheduled(cron = "${robi.send.schedule.single}")
+//	@Scheduled(cron = "${robi.send.schedule.single}", initialDelay = 63000)
+	@Scheduled(fixedRateString = "${robi.send.schedule.single}", initialDelay = 63000)
 	@PostMapping("/robi/single")
 	public void triggerRobiSingle() {
 		if (isRobiActive) {
@@ -100,7 +107,8 @@ public class SmsController {
 		}
 	}
 
-	@Scheduled(cron = "${robi.send.schedule.group}")
+//	@Scheduled(cron = "${robi.send.schedule.group}", initialDelay = 87000)
+	@Scheduled(fixedRateString = "${robi.send.schedule.group}", initialDelay = 87000)
 	@PostMapping("/robi/group")
 	public void triggerRobiGroup() {
 		if (isRobiActive) {

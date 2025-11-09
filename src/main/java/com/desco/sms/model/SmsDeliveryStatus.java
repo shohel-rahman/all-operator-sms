@@ -11,8 +11,8 @@ import lombok.Data;
 
 @Data
 @Entity
-//@Table(name = "SMS_DELIVERY_STATUS" , schema = "SMS_STORAGE")
-@Table(name = "SMS_DELIVERY_STATUS" , schema = "SHOHEL")
+@Table(name = "SMS_DELIVERY_STATUS" , schema = "SMS_STORAGE")
+//@Table(name = "SMS_DELIVERY_STATUS" , schema = "SHOHEL")
 public class SmsDeliveryStatus {
 
 	@Id

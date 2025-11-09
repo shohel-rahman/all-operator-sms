@@ -33,14 +33,16 @@ public class DeliveryStatusController {
 	@Autowired
 	GpDeliveryService gpDeliveryService;
 	
-	@Scheduled(cron = "${gp.dlr.schedule}")
+//	@Scheduled(cron = "${gp.dlr.schedule}", initialDelay = 42000)
+	@Scheduled(fixedRateString = "${gp.dlr.schedule}", initialDelay = 42000)
 	@PostMapping("/gp")
 	public void triggerGp() {
 		if(gpDeliveryActive)
 			gpDeliveryService.checkGpDelivery();
 	}
 	
-	@Scheduled(cron = "${robi.dlr.schedule}")
+//	@Scheduled(cron = "${robi.dlr.schedule}", initialDelay = 107000)
+	@Scheduled(fixedRateString =  "${robi.dlr.schedule}", initialDelay = 107000)
 	@PostMapping("/robi")
 	public void triggerRobi() {
 		if(robiDeliveryActive)
@@ -48,7 +50,8 @@ public class DeliveryStatusController {
 	}
 
 	
-	@Scheduled(cron = "${banglalink.dlr.schedule}")
+//	@Scheduled(cron = "${banglalink.dlr.schedule}", initialDelay = 166000)
+	@Scheduled(fixedRateString = "${banglalink.dlr.schedule}", initialDelay = 166000)
 	@PostMapping("/banglalink")
 	public void triggerBanglalink() {
 		if(blDeliveryActive)

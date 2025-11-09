@@ -5,6 +5,7 @@ import java.time.ZoneId;
 import java.util.ArrayList;
 import java.util.Collections;
 import java.util.HashMap;
+import java.util.Iterator;
 import java.util.List;
 import java.util.Map;
 import java.util.Objects;
@@ -128,9 +129,28 @@ public class BlDeliveryService {
 			singleStatus.setStatusDescription(smsDeliveryResponse.get(timeKey).getStatusInfo().get(BlCheckDeliveryResponseField.errordescription).toString());
 			
 			if(singleStatus.getStatusCode().toString().equalsIgnoreCase("1000")) {
-				int st = smsDeliveryResponse.get(timeKey).getStatusInfo().get(BlCheckDeliveryResponseField.deliverystatus).toString().indexOf("-") + 1;
-				int end = smsDeliveryResponse.get(timeKey).getStatusInfo().get(BlCheckDeliveryResponseField.deliverystatus).toString().indexOf("]", st) ;
-				singleStatus.setDeliveryStatus(smsDeliveryResponse.get(timeKey).getStatusInfo().get(BlCheckDeliveryResponseField.deliverystatus).toString().substring(st, end));
+				
+				String dlrStatusArr = smsDeliveryResponse.get(timeKey).getStatusInfo().get(BlCheckDeliveryResponseField.deliverystatus).toString();
+				dlrStatusArr = dlrStatusArr.substring(1, dlrStatusArr.length()-1);				
+				
+				if(dlrStatusArr.contains(",")) {
+					
+					String[] fullDlrStatus = dlrStatusArr.split(",");					
+					String overallStatus = "";
+					for (int i=0; i<fullDlrStatus.length; i++) {
+						String [] hy = fullDlrStatus[i].split("-");						
+						overallStatus = hy[1];
+						if(!hy[1].equalsIgnoreCase("Delivered")) {							
+							break;
+						}
+					}
+
+					singleStatus.setDeliveryStatus(overallStatus);
+				}
+				else {
+					int st = smsDeliveryResponse.get(timeKey).getStatusInfo().get(BlCheckDeliveryResponseField.deliverystatus).toString().indexOf("-");
+					singleStatus.setDeliveryStatus(dlrStatusArr.substring(st, dlrStatusArr.length()));
+				}
 			}
 			
 			singleStatus.setSmsId(sentSmsList.get(smsListPos).getId());

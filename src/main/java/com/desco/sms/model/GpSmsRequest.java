@@ -27,7 +27,7 @@ public class GpSmsRequest {
 
 	public void setFixedFields() {
 		setCountrycode("880");
-		setBill_msisdn("01708403636");
+		setBill_msisdn("01713016120");
 		setRn_code("71");
 	}
 

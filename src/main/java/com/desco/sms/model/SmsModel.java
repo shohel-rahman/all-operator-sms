@@ -15,8 +15,8 @@ import lombok.Data;
 @Data
 @Entity
 @DynamicUpdate
-//@Table(name = "SMS_QUEUE" , schema = "SMS_STORAGE")
-@Table(name = "SMS_QUEUE" , schema = "SHOHEL")
+@Table(name = "SMS_QUEUE" , schema = "SMS_STORAGE")
+//@Table(name = "SMS_QUEUE" , schema = "SHOHEL")
 public class SmsModel {
 
 	@Id
